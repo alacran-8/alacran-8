@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0e0808"/>
+      <stop offset="1" stop-color="#2a1513"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffa500" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#880202" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb" cx="0.38" cy="0.32" r="0.75">
+      <stop offset="0" stop-color="#fff3c4"/>
+      <stop offset=".35" stop-color="#ffd700"/>
+      <stop offset=".7" stop-color="#ff8c00"/>
+      <stop offset="1" stop-color="#b3200a"/>
+    </radialGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#fcbc23"/>
+    </linearGradient>
+    <linearGradient id="tube" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#880202" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#ff7a00"/>
+      <stop offset="1" stop-color="#ffd700" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .flow { stroke-dasharray: 260 900; animation: flow 6s linear infinite; }
+      .flow2 { stroke-dasharray: 160 700; animation: flow 9s linear infinite reverse; }
+      .pulse { transform-origin: 1080px 150px; animation: pulse 3.2s ease-in-out infinite; }
+      .spin { transform-origin: 1080px 150px; animation: spin 24s linear infinite; }
+      @keyframes flow { to { stroke-dashoffset: -1160; } }
+      @keyframes pulse { 0%,100% { transform: scale(1); opacity: .85 } 50% { transform: scale(1.08); opacity: 1 } }
+      @keyframes spin { to { transform: rotate(360deg); } }
+    </style>
+  </defs>
+  <rect width="1280" height="300" rx="24" fill="url(#bg)"/>
+  <path d="M-20 250 C 260 150, 420 330, 700 210 S 1100 90, 1300 180" fill="none" stroke="#ff7a00" stroke-opacity=".12" stroke-width="5"/>
+  <path class="flow" d="M-20 250 C 260 150, 420 330, 700 210 S 1100 90, 1300 180" fill="none" stroke="url(#tube)" stroke-width="5" stroke-linecap="round"/>
+  <path class="flow2" d="M-20 270 C 300 190, 460 320, 720 240 S 1120 140, 1300 220" fill="none" stroke="#ffd700" stroke-opacity=".6" stroke-width="2" stroke-linecap="round"/>
+  <circle class="pulse" cx="1080" cy="150" r="140" fill="url(#glow)"/>
+  <g class="spin">
+    <circle cx="1080" cy="150" r="108" fill="none" stroke="#ffd700" stroke-width="1.5" stroke-dasharray="3 12" opacity=".6"/>
+    <circle cx="1188" cy="150" r="5" fill="#ffd700"/>
+  </g>
+  <circle cx="1080" cy="150" r="78" fill="url(#orb)"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="80" y="128" font-size="72" font-weight="800" fill="url(#title)">Alacran</text>
+    <text x="82" y="176" font-size="26" fill="#e8d9c8">Windows optimizasyonu · Yüksek FPS · Düşük gecikme</text>
+    <text x="82" y="222" font-size="18" fill="#b89f8a">alacrantweak.com  ·  YouTube @alacrann  ·  Kick alacranfps</text>
+  </g>
+</svg>

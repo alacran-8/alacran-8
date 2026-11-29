@@ -56,22 +56,6 @@ Aylık gelir ve gider takibi, bütçe limiti uyarısı, etkileşimli kategori da
 
 <br>
 
-### Kullandığım Teknolojiler
-
-<p>
-<img src="https://img.shields.io/badge/Rust-b7410e?style=flat-square&logo=rust&logoColor=white" alt="Rust">
-<img src="https://img.shields.io/badge/Tauri-24c8db?style=flat-square&logo=tauri&logoColor=black" alt="Tauri">
-<img src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
-<img src="https://img.shields.io/badge/JavaScript-d9b500?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
-<img src="https://img.shields.io/badge/HTML5-e34f26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
-<img src="https://img.shields.io/badge/CSS3-1572b6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
-<img src="https://img.shields.io/badge/Git-f05032?style=flat-square&logo=git&logoColor=white" alt="Git">
-<img src="https://img.shields.io/badge/Windows-0078d4?style=flat-square&logo=windows11&logoColor=white" alt="Windows">
-<img src="https://img.shields.io/badge/Batch-4d4d4d?style=flat-square&logo=windowsterminal&logoColor=white" alt="Batch">
-</p>
-
-<br>
-
 <div align="center">
 <sub>Temiz kod, yüksek performans, açık kaynak.</sub>
 </div>

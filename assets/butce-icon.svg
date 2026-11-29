@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" width="72" height="72" role="img" aria-label="Bütçe Takip">
+  <rect width="72" height="72" rx="16" fill="#1D4ED8"/>
+  <rect x="8" y="8" width="56" height="56" rx="11" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2"/>
+  <text x="36" y="48" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="36" font-weight="700" fill="#FFFFFF">₺</text>
+</svg>

@@ -20,6 +20,7 @@ Web uygulamaları, masaüstü yazılımları ve Windows sistem araçları geliş
 Performans, sade arayüz ve gerçek bir problemi çözen açık kaynak projeler üzerine çalışıyorum.
 
 - Masaüstü ve sistem tarafında Rust, Tauri ve TypeScript ile Windows optimizasyon araçları geliştiriyorum
+- Mobil tarafta Kotlin ve Jetpack Compose ile Android uygulamaları yazıyorum
 - Web tarafında hızlı, erişilebilir ve temiz kodlu uygulamalar üretiyorum
 - Rekabetçi oyunlar için düşük gecikme ve sistem optimizasyonu üzerine içerik paylaşıyorum
 
@@ -49,6 +50,18 @@ Windows için tek tıkla, geri alınabilir oyun ve sistem optimizasyonu. Her aya
 **[Bütçe Takip](https://github.com/alacran-8/butce-takip)** · [Canlı Demo](https://alacran-8.github.io/butce-takip/)<br>
 Aylık gelir ve gider takibi, bütçe limiti uyarısı, etkileşimli kategori dağılımı, açık/koyu tema, geri alma (undo) ve Excel uyumlu CSV dışa aktarma sunan web uygulaması.<br>
 <sub>HTML · CSS · JavaScript</sub>
+
+</td>
+</tr>
+<tr>
+<td width="96" align="center" valign="middle">
+<a href="https://github.com/alacran-8/gelisiyorum"><img src="assets/gelisiyorum-icon.png" width="72" alt="Gelişiyorum"></a>
+</td>
+<td valign="middle">
+
+**[Gelişiyorum](https://github.com/alacran-8/gelisiyorum)** · ![release](https://img.shields.io/github/v/release/alacran-8/gelisiyorum?style=flat-square&color=6EE7B7&label=)<br>
+Günlük rutinini hatırlatan, ilerlemeni gösteren çevrimdışı Android uygulaması. Akıllı bildirimler, seri ve rozetler, ısı haritası, widget'lar, gelecekteki kendine notlar.<br>
+<sub>Kotlin · Jetpack Compose · Room</sub>
 
 </td>
 </tr>

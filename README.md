@@ -4,6 +4,7 @@
 
 <br>
 
+<a href="https://alacran.vercel.app"><img src="https://img.shields.io/badge/Portfolyo-ff4d1f?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolyo"></a>
 <a href="https://www.alacrantweak.com"><img src="https://img.shields.io/badge/alacrantweak.com-880202?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Web"></a>
 <a href="https://www.youtube.com/@alacrann"><img src="https://img.shields.io/badge/YouTube-c4302b?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
 <a href="https://kick.com/alacranfps"><img src="https://img.shields.io/badge/Kick-53fc18?style=for-the-badge&logo=kick&logoColor=black" alt="Kick"></a>

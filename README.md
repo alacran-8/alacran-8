@@ -32,6 +32,18 @@ Performans, sade arayüz ve gerçek bir problemi çözen açık kaynak projeler 
 <table>
 <tr>
 <td width="96" align="center" valign="middle">
+<a href="https://github.com/alacran-8/parti-odasi"><img src="assets/parti-icon.png" width="72" alt="Parti Odası"></a>
+</td>
+<td valign="middle">
+
+**[Parti Odası](https://github.com/alacran-8/parti-odasi)** · [Canlı Oyna](https://parti-odasi.vercel.app)<br>
+Tarayıcıda oynanan Türkçe parti oyunu. İki telefon yeter: biri oda kurar, diğerleri 4 harfli kodla katılır. Kurulum yok, 52 oyun paketi.<br>
+<sub>JavaScript · PeerJS (WebRTC) · PWA</sub>
+
+</td>
+</tr>
+<tr>
+<td width="96" align="center" valign="middle">
 <a href="https://github.com/alacran-8/alacran-tweaking-tool"><img src="assets/tweak-icon.png" width="72" alt="Alacran Tweak Tool"></a>
 </td>
 <td valign="middle">

@@ -1,0 +1,77 @@
+{
+  "username": "alacran-8",
+  "title": "ALACRAN",
+  "name": "Özgür Dılşad Şeker",
+  "location": "Türkiye",
+  "role": "Web, masaüstü ve Android uygulamaları geliştiriyorum",
+  "about": [
+    {
+      "date": "2026-12-15",
+      "text": "alacran-claude-gpt-gemini aracını yayımladım."
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Parti Odası’nın yayınlanması"
+    },
+    {
+      "date": "2026-11-30",
+      "text": "Gelişiyorum başlangıcı"
+    },
+    {
+      "date": "2026-11-29",
+      "text": "Bütçe Takip yayını"
+    },
+    {
+      "date": "2025-10-29",
+      "text": "Alacran Tweak Tool projesine başladım."
+    }
+  ],
+  "projects": [
+    {
+      "id": "alacran-tweaking-tool",
+      "name": "alacran-tweaking-tool",
+      "description": "Windows oyun ve sistem ayarlarını tek tıkla optimize eden taşınabilir araç. Değişiklikler geri alınabilir."
+    },
+    {
+      "id": "alacran-claude-gpt-gemini",
+      "name": "alacran-claude-gpt-gemini",
+      "description": "Claude, GPT ve Gemini’yi tek ekip olarak çalıştıran orkestrasyon aracı."
+    },
+    {
+      "id": "gelisiyorum",
+      "name": "gelisiyorum",
+      "description": "Günlük rutinlerini takip edip seriler ve rozetlerle ilerlemeni görebileceğin çevrimdışı Android uygulaması."
+    },
+    {
+      "id": "parti-odasi",
+      "name": "parti-odasi",
+      "description": "Dört harfli oda koduyla katılabileceğin, tarayıcıda oynanan Türkçe parti oyunu."
+    }
+  ],
+  "links": [
+    {
+      "id": "portfolyo",
+      "name": "Portfolyo",
+      "icon": "vercel",
+      "url": "https://dilsadseker.dev"
+    },
+    {
+      "id": "youtube",
+      "name": "YouTube",
+      "icon": "youtube",
+      "url": "https://www.youtube.com/@alacrann"
+    },
+    {
+      "id": "instagram",
+      "name": "Instagram",
+      "icon": "instagram",
+      "url": "https://www.instagram.com/alacran_8"
+    },
+    {
+      "id": "kick",
+      "name": "Kick",
+      "icon": "kick",
+      "url": "https://kick.com/alacranfps"
+    }
+  ]
+}

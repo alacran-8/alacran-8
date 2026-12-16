@@ -1,0 +1,68 @@
+name: Profil kartları
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'profile/**'
+      - '!profile/cards/**'
+permissions:
+  contents: write
+concurrency:
+  group: profile-cards-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - if: hashFiles('package-lock.json') == ''
+        run: npm install --package-lock-only --ignore-scripts
+      - run: npm ci
+      - run: npm run fetch
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - run: npm run render
+      - run: npm test
+      - name: Tarayıcı önizlemesi
+        run: |
+          node profile/preview.mjs &
+          server=$!
+          trap 'kill "$server"' EXIT
+          curl --retry 5 --retry-connrefused --fail -s http://127.0.0.1:4173/ > /dev/null
+          google-chrome --headless --disable-gpu --window-size=900,5100 \
+            --virtual-time-budget=5000 --dump-dom http://127.0.0.1:4173/ > "$RUNNER_TEMP/profile.html"
+          grep -q 'data-preview="ready"' "$RUNNER_TEMP/profile.html"
+          google-chrome --headless --disable-gpu --window-size=900,5100 \
+            --force-prefers-reduced-motion --virtual-time-budget=3000 \
+            --screenshot="$RUNNER_TEMP/profile.png" http://127.0.0.1:4173/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: profil-onizleme
+          path: ${{ runner.temp }}/profile.png
+          retention-days: 3
+      - name: Değişen kartları yayımla
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('node:fs')
+            const {execFileSync} = require('node:child_process')
+            const paths = ['README.md', 'package-lock.json', 'profile/cards/*.svg']
+            execFileSync('git', ['add', '--', ...paths])
+            const changed = execFileSync('git', ['diff', '--cached', '--name-only', '-z'],
+              {encoding:'utf8'}).split('\0').filter(Boolean)
+            if (!changed.length) return
+            const additions = changed.map(path => ({path, contents:fs.readFileSync(path,'base64')}))
+            // GitHub assigns the authenticated github-actions[bot] identity.
+            await github.graphql(`mutation($input:CreateCommitOnBranchInput!) {
+              createCommitOnBranch(input:$input) { commit { oid } }
+            }`, {input:{
+              branch:{repositoryNameWithOwner:process.env.GITHUB_REPOSITORY, branchName:context.ref.replace('refs/heads/','')},
+              expectedHeadOid:context.sha, message:{headline:'Profil kartlarını güncelle'},
+              fileChanges:{additions}
+            }})

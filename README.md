@@ -1,87 +1,36 @@
-<div align="center">
+<p align="center">
+<a href="https://github.com/alacran-8"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/hero-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/hero-light.svg"><img src="profile/cards/hero-light.svg" width="100%" alt="Özgür Dılşad Şeker | Türkiye | Web, masaüstü ve Android uygulamaları geliştiriyorum"></picture></a>
+</p>
 
-<img src="assets/header.svg" alt="Alacran" width="100%">
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/about-light.svg"><img src="profile/cards/about-light.svg" width="100%" alt="Hakkımda ve çalışma alanlarım"></picture>
+</p>
 
-<br>
+<p align="center">
+<a href="https://github.com/alacran-8?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-light.svg" width="100%" alt="GitHub istatistiklerim"></picture></a>
+</p>
 
-<a href="https://dilsadseker.dev"><img src="https://img.shields.io/badge/Portfolyo-ff4d1f?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolyo"></a>
-<a href="https://www.alacrantweak.com"><img src="https://img.shields.io/badge/alacrantweak.com-880202?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Web"></a>
-<a href="https://www.youtube.com/@alacrann"><img src="https://img.shields.io/badge/YouTube-c4302b?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
-<a href="https://kick.com/alacranfps"><img src="https://img.shields.io/badge/Kick-53fc18?style=for-the-badge&logo=kick&logoColor=black" alt="Kick"></a>
-<a href="https://www.instagram.com/alacran_8"><img src="https://img.shields.io/badge/Instagram-e1306c?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
-<img src="https://img.shields.io/badge/Discord-alacran__-5865f2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: alacran_">
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/projects-header-light.svg"><img src="profile/cards/projects-header-light.svg" width="100%" alt="Öne çıkan projeler"></picture>
+</p>
 
-</div>
+<p align="center">
+<a href="https://github.com/alacran-8/alacran-tweaking-tool"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-alacran-tweaking-tool-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-alacran-tweaking-tool-light.svg"><img src="profile/cards/project-alacran-tweaking-tool-light.svg" width="49%" alt="alacran-tweaking-tool | Windows oyun ve sistem ayarlarını tek tıkla optimize eden taşınabilir araç. Değişiklikler geri alınabilir."></picture></a>
+<a href="https://github.com/alacran-8/alacran-claude-gpt-gemini"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-alacran-claude-gpt-gemini-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-alacran-claude-gpt-gemini-light.svg"><img src="profile/cards/project-alacran-claude-gpt-gemini-light.svg" width="49%" alt="alacran-claude-gpt-gemini | Claude, GPT ve Gemini’yi tek ekip olarak çalıştıran orkestrasyon aracı."></picture></a>
+</p>
 
-<br>
+<p align="center">
+<a href="https://github.com/alacran-8/gelisiyorum"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-gelisiyorum-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-gelisiyorum-light.svg"><img src="profile/cards/project-gelisiyorum-light.svg" width="49%" alt="gelisiyorum | Günlük rutinlerini takip edip seriler ve rozetlerle ilerlemeni görebileceğin çevrimdışı Android uygulaması."></picture></a>
+<a href="https://github.com/alacran-8/parti-odasi"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-parti-odasi-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-parti-odasi-light.svg"><img src="profile/cards/project-parti-odasi-light.svg" width="49%" alt="parti-odasi | Dört harfli oda koduyla katılabileceğin, tarayıcıda oynanan Türkçe parti oyunu."></picture></a>
+</p>
 
-### Merhaba, ben Özgür Dılşad Şeker (Alacran)
+<p align="center">
+<a href="https://dilsadseker.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-portfolyo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-portfolyo-light.svg"><img src="profile/cards/link-portfolyo-light.svg" width="23%" alt="Portfolyo sayfam"></picture></a>
+<a href="https://www.youtube.com/@alacrann"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-youtube-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-youtube-light.svg"><img src="profile/cards/link-youtube-light.svg" width="23%" alt="YouTube sayfam"></picture></a>
+<a href="https://www.instagram.com/alacran_8"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-instagram-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-instagram-light.svg"><img src="profile/cards/link-instagram-light.svg" width="23%" alt="Instagram sayfam"></picture></a>
+<a href="https://kick.com/alacranfps"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-kick-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-kick-light.svg"><img src="profile/cards/link-kick-light.svg" width="23%" alt="Kick sayfam"></picture></a>
+</p>
 
-Web uygulamaları, masaüstü yazılımları ve Windows sistem araçları geliştiriyorum.
-Performans, sade arayüz ve gerçek bir problemi çözen açık kaynak projeler üzerine çalışıyorum.
-
-- Masaüstü ve sistem tarafında Rust, Tauri ve TypeScript ile Windows optimizasyon araçları geliştiriyorum
-- Mobil tarafta Kotlin ve Jetpack Compose ile Android uygulamaları yazıyorum
-- Web tarafında hızlı, erişilebilir ve temiz kodlu uygulamalar üretiyorum
-- Rekabetçi oyunlar için düşük gecikme ve sistem optimizasyonu üzerine içerik paylaşıyorum
-
-<br>
-
-### Öne Çıkan Projeler
-
-<table>
-<tr>
-<td width="96" align="center" valign="middle">
-<a href="https://github.com/alacran-8/parti-odasi"><img src="assets/parti-icon.png" width="72" alt="Parti Odası"></a>
-</td>
-<td valign="middle">
-
-**[Parti Odası](https://github.com/alacran-8/parti-odasi)** · [Canlı Oyna](https://parti-odasi.vercel.app)<br>
-Tarayıcıda oynanan Türkçe parti oyunu. İki telefon yeter: biri oda kurar, diğerleri 4 harfli kodla katılır. Kurulum yok, 52 oyun paketi.<br>
-<sub>JavaScript · PeerJS (WebRTC) · PWA</sub>
-
-</td>
-</tr>
-<tr>
-<td width="96" align="center" valign="middle">
-<a href="https://github.com/alacran-8/alacran-tweaking-tool"><img src="assets/tweak-icon.png" width="72" alt="Alacran Tweak Tool"></a>
-</td>
-<td valign="middle">
-
-**[Alacran Tweak Tool](https://github.com/alacran-8/alacran-tweaking-tool)** · ![release](https://img.shields.io/github/v/release/alacran-8/alacran-tweaking-tool?style=flat-square&color=880202&label=)<br>
-Windows için tek tıkla, geri alınabilir oyun ve sistem optimizasyonu. Her ayar ne yaptığını açıklar, tüm değişiklikler geri alınabilir. Kurulum gerektirmez, tek dosya olarak çalışır.<br>
-<sub>Rust · Tauri · TypeScript</sub>
-
-</td>
-</tr>
-<tr>
-<td width="96" align="center" valign="middle">
-<a href="https://github.com/alacran-8/butce-takip"><img src="assets/butce-icon.svg" width="64" alt="Bütçe Takip"></a>
-</td>
-<td valign="middle">
-
-**[Bütçe Takip](https://github.com/alacran-8/butce-takip)** · [Canlı Demo](https://alacran-8.github.io/butce-takip/)<br>
-Aylık gelir ve gider takibi, bütçe limiti uyarısı, etkileşimli kategori dağılımı, açık/koyu tema, geri alma (undo) ve Excel uyumlu CSV dışa aktarma sunan web uygulaması.<br>
-<sub>HTML · CSS · JavaScript</sub>
-
-</td>
-</tr>
-<tr>
-<td width="96" align="center" valign="middle">
-<a href="https://github.com/alacran-8/gelisiyorum"><img src="assets/gelisiyorum-icon.png" width="72" alt="Gelişiyorum"></a>
-</td>
-<td valign="middle">
-
-**[Gelişiyorum](https://github.com/alacran-8/gelisiyorum)** · ![release](https://img.shields.io/github/v/release/alacran-8/gelisiyorum?style=flat-square&color=6EE7B7&label=)<br>
-Günlük rutinini hatırlatan, ilerlemeni gösteren çevrimdışı Android uygulaması. Akıllı bildirimler, seri ve rozetler, ısı haritası, widget'lar, gelecekteki kendine notlar.<br>
-<sub>Kotlin · Jetpack Compose · Room</sub>
-
-</td>
-</tr>
-</table>
-
-<br>
-
-<div align="center">
-<sub>Temiz kod, yüksek performans, açık kaynak.</sub>
-</div>
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg"><img src="profile/cards/footer-light.svg" width="100%" alt="Tüm değişiklikler güncel"></picture>
+</p>

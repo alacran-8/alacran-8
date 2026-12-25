@@ -23,14 +23,14 @@
     },
     {
       "date": "2025-10-29",
-      "text": "Alacran Tweak Tool projesine başladım."
+      "text": "Alacran Optimizer projesine başladım."
     }
   ],
   "projects": [
     {
-      "id": "alacran-tweaking-tool",
-      "name": "alacran-tweaking-tool",
-      "description": "Windows oyun ve sistem ayarlarını tek tıkla optimize eden taşınabilir araç. Değişiklikler geri alınabilir."
+      "id": "alacran-optimizer",
+      "name": "alacran-optimizer",
+      "description": "Windows’u tarayıp puanlayan, 151 ayarı tek pencereden düzenleyen taşınabilir araç. Ayarlar geri alınabilir."
     },
     {
       "id": "alacran-claude-gpt-gemini",

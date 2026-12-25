@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/alacran-8/alacran-tweaking-tool"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-alacran-tweaking-tool-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-alacran-tweaking-tool-light.svg"><img src="profile/cards/project-alacran-tweaking-tool-light.svg" width="49%" alt="alacran-tweaking-tool | Windows oyun ve sistem ayarlarını tek tıkla optimize eden taşınabilir araç. Değişiklikler geri alınabilir."></picture></a>
+<a href="https://github.com/alacran-8/alacran-optimizer"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-alacran-optimizer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-alacran-optimizer-light.svg"><img src="profile/cards/project-alacran-optimizer-light.svg" width="49%" alt="alacran-optimizer | Windows’u tarayıp puanlayan, 151 ayarı tek pencereden düzenleyen taşınabilir araç. Ayarlar geri alınabilir."></picture></a>
 <a href="https://github.com/alacran-8/alacran-claude-gpt-gemini"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-alacran-claude-gpt-gemini-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-alacran-claude-gpt-gemini-light.svg"><img src="profile/cards/project-alacran-claude-gpt-gemini-light.svg" width="49%" alt="alacran-claude-gpt-gemini | Claude, GPT ve Gemini’yi tek ekip olarak çalıştıran orkestrasyon aracı."></picture></a>
 </p>
 

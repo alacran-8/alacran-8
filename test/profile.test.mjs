@@ -20,7 +20,7 @@ const CARD_IDS = [
   'stats',
   'projects-header',
   'project-parti-odasi',
-  'project-alacran-tweaking-tool',
+  'project-alacran-optimizer',
   'project-alacran-claude-gpt-gemini',
   'project-gelisiyorum',
   'link-portfolyo',
@@ -32,7 +32,7 @@ const CARD_IDS = [
 
 const PROJECT_CARD_IDS = [
   'project-parti-odasi',
-  'project-alacran-tweaking-tool',
+  'project-alacran-optimizer',
   'project-alacran-claude-gpt-gemini',
   'project-gelisiyorum',
 ];
